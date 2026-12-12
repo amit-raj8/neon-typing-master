@@ -39,7 +39,10 @@ npm install
 npm run dev
 
 # Run unit tests
-npx vitest run
+npm test
+
+# Type-check without emitting
+npm run typecheck
 
 # Type-check & build for production
 npm run build
